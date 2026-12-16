@@ -16,4 +16,4 @@ I love using AI agents to build small tools. That doesn't make me uncritical abo
 
 ## Sponsorships
 
-Sponsorships welcome — entirely optional and intentionally tiny. They fund a pooled budget for cheap AI models, and occasionally the coffee that supervises them. Small models, tightly supervised: AI proposes, I decide, and your files stay yours. No perks, no SLAs, no functioning robot guaranteed.
+Sponsorships welcome — entirely optional and intentionally tiny. They fund a pooled budget for cheap AI models, and occasionally the coffee that supervises them.
