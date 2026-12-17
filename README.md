@@ -7,7 +7,7 @@ Now with AI coding agents, back to full stack at full throttle. I describe syste
 - [game-library-template](https://github.com/Timbukto/game-library-template): your games, your files, your site — 1,000+ games across 8 platforms, Cloudflare D1 backend, agent-readable, forkable, no ads or trackers
 - [LangOtto](https://github.com/Timbukto/LangOtto): supervised Langrisser Mobile (PC) automation pilot — playbook plus PowerShell worker; run it supervised and watch it work
 - [TALO](https://github.com/Timbukto/TALO): a spoken language for talking to AI faster than English — 12 letters, 111 words, benchmark included, losses published
-- Amazon Prime photo cleaner: local-first review tool for culling and tagging family photos (private for now)
+- [amazon-photo-cleanup](https://github.com/Timbukto/amazon-photo-cleanup): local-first Amazon Photos cleanup tool — scan, classify and review locally, dry-run Move to Trash only
 - More in progress: Godot/Blender game base and other small experiments
 
 ## Writing
